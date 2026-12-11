@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTSAL PRO — Магазин экипировки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">⚽ FUTSAL<span>PRO</span></div>
+        <button id="cart-btn" class="cart-btn">
+            Корзина (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <section class="hero">
+        <h1>Всё для паркета и побед</h1>
+        <p>Оригинальные футзалки, мячи с низким отскоком и защита</p>
+    </section>
+
+    <main class="container">
+        <div class="filters">
+            <button class="filter-btn active" data-category="Все">Все товары</button>
+            <button class="filter-btn" data-category="Футзалки">Футзалки</button>
+            <button class="filter-btn" data-category="Мячи">Мячи</button>
+            <button class="filter-btn" data-category="Экипировка">Экипировка</button>
+        </div>
+
+        <div id="products-grid" class="products-grid">
+            <!-- Сюда JS загрузит товары с сервера -->
+        </div>
+    </main>
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close">&times;</span>
+            <h2>Ваш заказ</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">Итого: <span id="total-price">0</span> сом</div>
+            
+            <form id="order-form">
+                <input type="text" id="customer-name" placeholder="Ваше имя" required>
+                <input type="tel" id="customer-phone" placeholder="Телефон (+996...)" required>
+                <button type="submit" class="checkout-btn">Оформить заказ</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

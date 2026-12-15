@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Futsal Pro • Football boots</title>
+    <link rel="stylesheet" href="main.css" />
+    <script defer src="shop-api.js"></script>
+  </head>
+  <body>
+    <div class="top">
+      <div class="wrap row">
+        <span>Free delivery on orders from 10,000 сом</span
+        ><button onclick="track()">Track order</button
+        ><button onclick="help()">Help</button
+        ><button onclick="account()">My account</button>
+      </div>
+    </div>
+    <header class="wrap row">
+      <a href="./" class="logo"><i></i>FUTSAL<b>PRO</b></a>
+      <nav id="nav"></nav>
+      <label class="search row"
+        ><span data-icon="search"></span
+        ><input
+          id="query"
+          placeholder="Search"
+          type="search"
+          aria-label="Search boots"
+      /></label>
+      <button
+        aria-label="Wishlist"
+        data-icon="heart"
+        onclick="choose('Wishlist')"
+      ></button>
+      <button
+        class="bag"
+        aria-label="Shopping bag"
+        data-icon="bag"
+        onclick="bag()"
+      ></button>
+    </header>
+    <main>
+      <section class="hero"><div class="wrap" id="banner"></div></section>
+      <section class="wrap" id="shop">
+        <div class="row title">
+          <h2>Football boots</h2>
+          <span id="count"></span>
+          <button
+            class="mobile"
+            onclick="document.querySelector('aside').classList.toggle('open')"
+          >
+            Filters
+          </button>
+          <select id="sort" aria-label="Sort products">
+            <option>Featured</option>
+            <option>Price low to high</option>
+            <option>Price high to low</option>
+            <option>Newest</option>
+          </select>
+        </div>
+        <div class="layout">
+          <aside id="filters"></aside>
+          <div id="grid"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <a class="logo" href="#">FUTSAL<b>PRO</b></a
+        ><button onclick="help()">Delivery & returns</button
+        ><button onclick="track()">Track order</button
+        ><button onclick="account()">My account</button>
+      </div>
+    </footer>
+    <dialog>
+      <button class="close" aria-label="Close" onclick="modal.close()">
+        ×
+      </button>
+      <div id="panel"></div>
+      <p id="error" role="alert"></p>
+    </dialog>
+  </body>
+</html>

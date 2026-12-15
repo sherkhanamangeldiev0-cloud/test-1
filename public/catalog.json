@@ -1,0 +1,194 @@
+[
+  {
+    "id": 11,
+    "name": "Nike Vapor 17 Academy",
+    "kids": false,
+    "surface": "Multi-ground",
+    "price": 6900,
+    "sale": true
+  },
+  {
+    "id": 7,
+    "name": "Nike Superfly 11 Pro",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 9900,
+    "sale": false
+  },
+  {
+    "id": 5,
+    "name": "Nike Tiempo Maestro Elite",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 15900,
+    "sale": true
+  },
+  {
+    "id": 17,
+    "name": "Nike Vapor 17 Academy",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 6900,
+    "sale": false
+  },
+  {
+    "id": 10,
+    "name": "Nike Phantom 6 High Pro",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 9900,
+    "sale": false
+  },
+  {
+    "id": 18,
+    "name": "Nike Superfly 11 Academy",
+    "kids": false,
+    "surface": "Multi-ground",
+    "price": 6900,
+    "sale": false
+  },
+  {
+    "id": 12,
+    "name": "Nike Vapor 17 Academy",
+    "kids": false,
+    "surface": "Turf",
+    "price": 6900,
+    "sale": false
+  },
+  {
+    "id": 16,
+    "name": "Nike Jr. Vapor 17 Academy",
+    "kids": true,
+    "surface": "Indoor",
+    "price": 4900,
+    "sale": true
+  },
+  {
+    "id": 2,
+    "name": "Nike Vapor 17 Elite",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 15900,
+    "sale": false
+  },
+  {
+    "id": 3,
+    "name": "Nike Phantom 6 Low Elite",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 15900,
+    "sale": false
+  },
+  {
+    "id": 4,
+    "name": "Nike Phantom 6 High Elite",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 15900,
+    "sale": false
+  },
+  {
+    "id": 6,
+    "name": "Nike Tiempo Ligera Pro",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 9900,
+    "sale": true
+  },
+  {
+    "id": 8,
+    "name": "Nike Vapor 17 Pro",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 9900,
+    "sale": false
+  },
+  {
+    "id": 9,
+    "name": "Nike Phantom 6 Low Pro",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 9900,
+    "sale": false
+  },
+  {
+    "id": 1,
+    "name": "Nike Superfly 11 Elite",
+    "kids": false,
+    "surface": "Firm ground",
+    "price": 15900,
+    "sale": false
+  },
+  {
+    "id": 13,
+    "name": "Nike Jr. Vapor 17 Pro",
+    "kids": true,
+    "surface": "Firm ground",
+    "price": 4900,
+    "sale": false
+  },
+  {
+    "id": 14,
+    "name": "Nike Jr. Vapor 17 Academy",
+    "kids": true,
+    "surface": "Multi-ground",
+    "price": 4900,
+    "sale": false
+  },
+  {
+    "id": 15,
+    "name": "Nike Jr. Vapor 17 Academy",
+    "kids": true,
+    "surface": "Turf",
+    "price": 4900,
+    "sale": false
+  },
+  {
+    "id": 19,
+    "name": "Nike Phantom 6 Low Academy",
+    "kids": false,
+    "surface": "Multi-ground",
+    "price": 6900,
+    "sale": false
+  },
+  {
+    "id": 20,
+    "name": "Nike Phantom 6 High Academy",
+    "kids": false,
+    "surface": "Multi-ground",
+    "price": 6900,
+    "sale": false
+  },
+  {
+    "id": 21,
+    "name": "Nike Jr. Phantom 6 Low Pro",
+    "kids": true,
+    "surface": "Multi-ground",
+    "price": 4900,
+    "sale": true
+  },
+  {
+    "id": 22,
+    "name": "Nike Jr. Superfly 11 Academy",
+    "kids": true,
+    "surface": "Multi-ground",
+    "price": 4900,
+    "sale": false
+  },
+  {
+    "id": 23,
+    "name": "Nike Jr. Phantom 6 Low Academy",
+    "kids": true,
+    "surface": "Multi-ground",
+    "price": 4900,
+    "sale": false
+  },
+  {
+    "id": 24,
+    "name": "Nike Jr. Phantom 6 High Academy",
+    "kids": true,
+    "surface": "Multi-ground",
+    "price": 4900,
+    "sale": false
+  }
+]

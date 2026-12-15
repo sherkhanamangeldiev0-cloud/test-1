@@ -91,3 +91,7 @@ VALUES
 (8, 'Football Socks',
 'Accessories', 650,
 'Comfortable football socks.', '🧦');
+CREATE TABLE IF NOT EXISTS stock (sku TEXT PRIMARY KEY, qty INTEGER CHECK(qty>=0));
+CREATE TABLE IF NOT EXISTS purchases (
+ ref TEXT PRIMARY KEY, customer TEXT, delivery TEXT, items TEXT, total INTEGER,
+ status TEXT DEFAULT 'Received', created TEXT DEFAULT CURRENT_TIMESTAMP);

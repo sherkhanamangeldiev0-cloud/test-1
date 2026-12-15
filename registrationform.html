@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | FUTSAL PRO</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/shop-api.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <a class="logo" href="index.html">
+        FUTSAL<span>PRO</span>
+    </a>
+
+    <nav>
+        <a href="index.html">Back to shop</a>
+    </nav>
+
+</header>
+
+<main class="form-page">
+
+    <form class="form-card" id="registration-form">
+
+        <p class="eyebrow">JOIN THE TEAM</p>
+
+        <h1>Create account</h1>
+
+        <p>Register to place an order at FUTSAL PRO.</p>
+
+        <label for="name">Full name</label>
+
+        <input
+            id="name"
+            name="name"
+            type="text"
+            minlength="2"
+            maxlength="80"
+            required
+        >
+
+        <label for="email">Email address</label>
+
+        <input
+            id="email"
+            name="email"
+            type="email"
+            maxlength="120"
+            required
+        >
+
+        <label for="password">
+            Password (at least 8 characters)
+        </label>
+
+        <input
+            id="password"
+            name="password"
+            type="password"
+            minlength="8"
+            required
+        >
+
+        <button class="button" type="submit">
+            Register
+        </button>
+
+        <p id="register-message" class="message"></p>
+
+        <p>
+            <a href="index.html">← Return to the shop</a>
+        </p>
+
+    </form>
+
+</main>
+
+</body>
+</html>

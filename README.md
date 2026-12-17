@@ -74,3 +74,6 @@ Without a database (`shop.db`), all user accounts, orders, and shoe stock counts
 
 **5. What was the most difficult part? How did I solve it?**
 The most difficult part was to understand how it all works, how what frontend, backend and database do. My steps to understand were: 1)ask my friends what are they and do they do,2)just ask at do explain it to me. 
+
+## 5. Link to render (deployed website)
+https://test-1-1-pklj.onrender.com

@@ -1,5 +1,5 @@
 # FUTSAL PRO – My Online Shop
-Student code: [YOUR_STUDENT_CODE]     My shop sells: Football and futsal boots in Bishkek
+Student name: [SHERKHAN AMANGELDIEV]     My shop sells: Football and futsal boots in Bishkek
 
 ## 1. My files
 | File | Part | What it does |
@@ -17,7 +17,7 @@ Student code: [YOUR_STUDENT_CODE]     My shop sells: Football and futsal boots i
 ---
 
 ## 2. Diagram
-![Architecture Diagram](images/diagram.png)
+![Architecture Diagram](public/diagram.png)
 
 **My diagram in words:**
 1. **Request:** The user interacts with the frontend (`public/index.html` and `public/js/shop-api.js`), which sends an HTTP request (such as registering, logging in, or placing an order) to the backend (`server.py`).

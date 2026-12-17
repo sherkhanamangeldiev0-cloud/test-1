@@ -28,7 +28,7 @@ Student name: [SHERKHAN AMANGELDIEV]     My shop sells: Football and futsal boot
 ---
 
 ## 3. Database
-![Database Schema](images/database.png)
+![Database Schema](public/database.png)
 
 **1. What does each table store?**
 * **`products`:** Stores the football boots available in the store, including their name, price, court surface (e.g., indoor/turf), EU size, and available stock count.
